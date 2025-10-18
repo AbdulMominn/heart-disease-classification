@@ -1,0 +1,93 @@
+The processed data contains the next info:
+
+1. age - age in years
+
+2. sex - sex
+    - 0 - female
+    - 1 - male
+
+3. chest_pain - chest pain (4 types)
+    - 1 - Typical Angina - chest pain or discomfort that occurs when the heart muscle
+    doesn’t get enough oxygen-rich blood (ischemia),
+    triggered by physical exertion or emotional stress,
+    strongly suggests coronary artery disease (CAD)
+    - 2 - Atypical Angina - Chest pain with some features of angina, but doesn’t meet
+    all criteria for typical angina,
+    may occur at rest or with exertion, pain might be less predictable or less severe,
+    location or type may differ from classic angina,
+    may indicate CAD
+    - 3 - Non-Anginal Pain - chest pain not related to heart disease,
+    not triggered by exertion and not relieved by rest/nitroglycerin,
+    related to muscles, bones, lungs, or digestive issues
+    - 4 - Asymptomatic (no chest pain)
+
+4. rest_bp - Resting blood pressure in mm Hg (millimeters of mercury)
+
+5. s_cholesterol - cholesterol in blood serum in mg/dl (milligrams per deciliter),
+    Cholesterol - fat-like substance essential for building cells and producing hormones,
+    but too much can increase the risk of heart disease
+    < 200 - normal
+    200–239 - Risky
+    ≥ 240 - High risk
+
+6. fbs - Fasting blood sugar (when the person didnt eat for at least 8 hours),
+    high FBS (≥ 126) can indicate insulin resistance or diabetes,
+    low FBS (<70 mg/dL) is called hypoglycemia and may cause dizziness, sweating, or fainting.
+    - 0 - < 120 mg/dl
+    - 1 - > 120 mg/dl
+
+7. rest_ecg - Resting electrocardiographic results
+    - 0 - Normal heart rhythm and rate
+    - 1 - ST-T wave abnormality (T-wave inversions or ST elevation/depression > 0.05 mV),
+        may suggest heart muscle stress or reduced blood flow,
+        common in angina, heart attack, or other cardiac conditions
+    - 2 - Probable or definite left ventricular hypertrophy - enlargement of the left
+        ventricle of the heart,
+        often due to high blood pressure or heart valve disease,
+        increases risk of heart failure, arrhythmias, and other cardiovascular complications
+
+8. max_hr - Maximum heart rate achieved during exercise test
+
+9. exang - Exercise-induced angina (chest pain or discomfort that occurs during physical
+activity or emotional stress and is relieved by rest or medication)
+    - 0 - no
+    - 1 - yes
+
+10. st_depression - Lowering of the ST segment on an electrocardiogram (ECG)
+    during a stress (exercise) test compared to the resting ECG.
+    Measured in millimeters (mm) below the baseline,
+    helps to detect ischemia (insufficient oxygen supply) during a stress test,
+    ≥1 mm depression often suggests coronary artery disease
+
+11. st_slope - Slope of the peak exercise ST segment.
+    - 1 - Up-sloping - Usually considered less indicative of ischemia;
+        can sometimes be normal.
+    - 2 - Flat - Moderately suspicious for ischemia,
+        especially if associated with ST depression ≥1 mm.
+    - 3 - Down-slopping - Strongly suggests myocardial ischemia;
+        higher risk of significant coronary artery disease.
+
+12. #_major_vessels - Number of major coronary vessels colored by fluoroscopy (0-3).
+    How many major coronary arteries show significant narrowing or blockage
+    when visualized using coronary angiography (fluoroscopy with contrast dye).
+    Important measure in diagnosing coronary artery disease (CAD).
+    - 0 - No major vessels narrowed
+    - 1 - One major vessel narrowed
+    - 2 - Two major vessels narrowed
+    - 3 - Three major vessels narrowed (triple-vessel disease)
+
+13. thalassemia - probably describes blood flow patterns in the heart
+    detected during the test, which can explain types of chest pain.
+    - 3 - Normal
+    - 6 - Fixed Defect - A portion of the heart shows reduced blood flow
+        both at rest and during stress.
+        Suggests scar tissue from a previous heart attack (myocardial infarction).
+        Chest pain may not occur during stress,
+        as the area is already damaged and non-functional.
+    - 7 - Reversible Defect - Blood flow is normal at rest but reduced during stress/exercise.
+        Indicates ischemia due to blocked or narrowed coronary arteries.
+        Chest pain typically occurs with exertion and improves with rest (classic angina).
+
+14. target - Diagnosis of heart disease (angiographic result)
+    - 0 - No heart disease
+    - 1-4 - Heart disease present (increasing severity or number of vessels affected)
