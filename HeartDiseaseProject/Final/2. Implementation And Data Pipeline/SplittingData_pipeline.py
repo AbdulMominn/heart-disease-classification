@@ -55,9 +55,9 @@ def split_data(base_path = "..",
     X_train[numeric_cols] = numeric_imputer.fit_transform(X_train[numeric_cols])
     X_test[numeric_cols] = numeric_imputer.transform(X_test[numeric_cols])
 
-    # Fill categorical columns with median
+    # Fill categorical columns with mode
     categorical_cols = ['sex', 'chest_pain', 'fbs', 'rest_ecg', 'exang', '#_major_vessels', 'thalassemia']
-    categorical_imputer = SimpleImputer(strategy='median')
+    categorical_imputer = SimpleImputer(strategy='most_frequent')
 
     # Fit categorical imputer on training data
     X_train[categorical_cols] = categorical_imputer.fit_transform(X_train[categorical_cols])
